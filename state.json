@@ -1,8 +1,7 @@
 {
   "latest_news": [
     "The PwD portal for NEET PG Counselling for Round 3-2026 has been further extended till 06:00 PM on 15.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board",
-    "Choice filling is available now …",
-    "The PwD portal for NEET PG Counselling for Round 3-2026 will remain available till 04:00 PM on 12.12.2026 for the Primary Assessment Board (Disability Centres) and Appellate Board."
+    "Choice filling is available now …"
   ],
   "current_events": [
     {
@@ -29,6 +28,10 @@
   "news_events": [
     {
       "text": "Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261221842490215.pdf"
+    },
+    {
+      "text": "Notice for Re-Opening of Resignation of Round-1 & 2, PG-2026",
       "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261204391808519.pdf"
     },
     {
@@ -42,10 +45,6 @@
     {
       "text": "Notice for Not Reported Candidates of Round-2",
       "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201287329579.pdf"
-    },
-    {
-      "text": "Notice reg Schedule of Round 3 of PG Counselling 2026",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201909147071.pdf"
     }
   ]
 }
