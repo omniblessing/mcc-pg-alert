@@ -28,10 +28,6 @@
   ],
   "news_events": [
     {
-      "text": "Notice for Resignation dated 24.12.2026",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612241553575771.pdf"
-    },
-    {
       "text": "Notice for Re-Opening of Resignation dated 21.12.2026",
       "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/2026122168850148.pdf"
     },
@@ -46,6 +42,10 @@
     {
       "text": "NRI List of Eligible Candidates for PG 2026 Round-3",
       "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261202818186906.pdf"
+    },
+    {
+      "text": "Notice for Not Reported Candidates of Round-2",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201287329579.pdf"
     }
   ]
 }
